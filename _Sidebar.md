@@ -2,7 +2,7 @@
 
 ### Spatial Tools Resources
 
-* **[Spatial Tools for Hadoop](https://github.com/Esri/spatial-framework-hadoop)**
+* **[Spatial Framework for Hadoop](https://github.com/Esri/spatial-framework-hadoop)**
  * [API Javadoc](http://esri.github.com/spatial-framework-hadoop/javadoc/)
 * **[Geometry API Java](https://github.com/Esri/geometry-api-java)**
  * [API Javadoc](http://esri.github.com/geometry-api-java/javadoc/)
