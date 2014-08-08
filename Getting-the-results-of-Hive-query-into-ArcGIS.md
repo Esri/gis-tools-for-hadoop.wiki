@@ -1,6 +1,6 @@
 # Getting the results of Hive query into ArcGIS
 
-If you have already generated a table using a query, skip to step 5. 
+> If you have already generated a table using a query, skip to step 5. 
 
 #####Step 1.	
 Start hive and add the functions and jar files [similar to the [sample example](https://github.com/Esri/gis-tools-for-hadoop/tree/master/samples/point-in-polygon-aggregation-hive) for steps 1-4]:
