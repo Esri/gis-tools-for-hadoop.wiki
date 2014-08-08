@@ -1,4 +1,4 @@
-# Getting the results of Hive query into ArcGIS
+# Getting the results of a Hive query into ArcGIS
 
 > If you have already generated a table using a query, skip to step 5. 
 
