@@ -1,0 +1,85 @@
+# Getting the results of Hive query into ArcGIS
+
+If you have already generated a table using a query, skip to step 5. 
+
+#####Step 1.	
+Start hive and add the functions and jar files [similar to the [sample example](https://github.com/Esri/gis-tools-for-hadoop/tree/master/samples/point-in-polygon-aggregation-hive) for steps 1-4]:
+```
+hive
+add jar
+   gis-tools-for-hadoop/samples/lib/esri-geometry-api.jar
+   gis-tools-for-hadoop/samples/lib/spatial-sdk-hadoop.jar;
+create temporary function ST_Point as 'com.esri.hadoop.hive.ST_Point';
+create temporary function ST_Contains as 'com.esri.hadoop.hive.ST_Contains';
+create temporary function ST_Bin as 'com.esri.hadoop.hive.ST_Bin';
+create temporary function ST_BinEnvelope as 'com.esri.hadoop.hive.ST_BinEnvelope';
+```
+
+#####Step 2.
+Generate your earthquake table and remove the first row of null values:
+```
+CREATE TABLE IF NOT EXISTS earthquakes (event_date STRING, latitude DOUBLE, longitude DOUBLE, magnitude DOUBLE)
+ROW FORMAT DELIMITED FIELDS TERMINATED BY ',';
+LOAD DATA LOCAL INPATH './earthquakes.csv' OVERWRITE INTO TABLE earthquakes;
+```
+```
+CREATE TABLE earthquakes_new(event_date STRING, latitude DOUBLE, longitude DOUBLE, magnitude DOUBLE);
+INSERT OVERWRITE TABLE earthquakes_new
+SELECT event_date, latitude, longitude, magnitude
+FROM earthquakes
+WHERE latitude is not null;
+```
+#####Step 3.
+Generate a new empty table `agg_samp` to save your query into.
+```
+DROP TABLE agg_samp;
+CREATE TABLE agg_samp(area binary, count double)
+ROW FORMAT SERDE 'com.esri.hadoop.hive.serde.JsonSerde'              
+STORED AS INPUTFORMAT 'com.esri.json.hadoop.EnclosedJsonInputFormat'
+OUTPUTFORMAT 'org.apache.hadoop.hive.ql.io.HiveIgnoreKeyTextOutputFormat';
+```
+#####Step 4.
+Generate your Query to bin your data using bins of 0.5 degrees, save this into your new table `agg_samp`
+```
+FROM (SELECT ST_Bin(0.5, ST_Point(longitude, latitude)) bin_id, * FROM earthquakes_new) bins
+INSERT OVERWRITE TABLE agg_samp
+SELECT ST_BinEnvelope(0.5, bin_id) shape, count(*) count
+GROUP BY bin_id;
+```
+#####Step 5.
+If you have not already done so, download the Geoprocessing Toolbox and follow the given [Instructions](https://github.com/Esri/geoprocessing-tools-for-hadoop). 
+#####Step 6.
+You will now use tools from the geoprocessing toolbox to move your table to a feature class. We recommend building a model [using model builder](http://help.arcgis.com/en/arcgisdesktop/10.0/pdf/creating-tools-in-modelbuilder-tutorial.pdf) and drag two tools from your toolbox into the model: `Copy from HDFS` and `JSON to Features`. 
+#####Step 7.
+![](wiki/image1.png)
+
+Double click on the `Copy from HDFS` tool.
+
+In hive type:  `describe formatted table_name` , where `table_name` is the table you generated in Step 4 (i.e. `describe formatted agg_samp`).
+
+
+![](wiki/image2.png)
+![](wiki/image3.png)
+
+|||
+|---------|----------|----------|
+|HDFS server hostname (Box 1): |	        This is your name node found above|
+|HDFS TCP port number ( Box 2):| 	Use the default unless you know another value|
+|HDFS username (Box 3):|  		In the terminal type: whoami [exit hive first]|
+|HDFS remote file (Box 4):| 	Use everything after and including the single slash (above)|
+|Output Local File (Box 5):|		Save it to a file, add .json on the end|
+
+#####Step 8.
+Double click on `JSON to Features` tool
+
+![](wiki/image4.png)
+
+|||
+|---------|----------|----------|
+|Input JSON (Box 1):             |			This is the same file you output from Copy from HDFS|
+|Output feature Class (Box 2):   |	         	This is the output, saved in a file geodatabase	|
+|JSON type (optional) (Box 3):   |		                                  Choose UNENCLOSED_JSON|
+
+
+#####Step 9.	 
+Run the model, and add the new feature class to your map. 
