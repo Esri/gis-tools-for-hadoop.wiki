@@ -1,10 +1,10 @@
 # Getting the results of a Hive query into ArcGIS
 
-> If you have already generated a table using a query, skip to step 5. 
+> If you have already generated a JSON table using a query, skip to step 5. 
 
-1. 	Start hive and add the functions and jar files [similar to the [sample example](https://github.com/Esri/gis-tools-for-hadoop/tree/master/samples/point-in-polygon-aggregation-hive) for steps 1-4]:
-	```
-	hive
+1. 	Start the hive command line and add the functions and jar files [similar to the [sample example](https://github.com/Esri/gis-tools-for-hadoop/tree/master/samples/point-in-polygon-aggregation-hive) for steps 1-4]:
+
+	```sql
 	add jar
 	   gis-tools-for-hadoop/samples/lib/esri-geometry-api.jar
 	   gis-tools-for-hadoop/samples/lib/spatial-sdk-hadoop.jar;
@@ -15,12 +15,13 @@
 	```
 
 2. Generate your earthquake table and remove the first row of null values:
-	```
+	```sql
 	CREATE TABLE IF NOT EXISTS earthquakes (event_date STRING, latitude DOUBLE, longitude DOUBLE, magnitude DOUBLE)
 	ROW FORMAT DELIMITED FIELDS TERMINATED BY ',';
 	LOAD DATA LOCAL INPATH './earthquakes.csv' OVERWRITE INTO TABLE earthquakes;
 	```
-	```
+
+	```sql
 	CREATE TABLE earthquakes_new(event_date STRING, latitude DOUBLE, longitude DOUBLE, magnitude DOUBLE);
 	INSERT OVERWRITE TABLE earthquakes_new
 	SELECT event_date, latitude, longitude, magnitude
@@ -29,7 +30,8 @@
 	```
 	
 3. Generate a new empty table `agg_samp` to save your query into.
-	```
+
+	```sql
 	DROP TABLE agg_samp;
 	CREATE TABLE agg_samp(area binary, count double)
 	ROW FORMAT SERDE 'com.esri.hadoop.hive.serde.JsonSerde'              
@@ -38,7 +40,8 @@
 	```
 	
 4. Generate your Query to bin your data using bins of 0.5 degrees, save this into your new table `agg_samp`
-	```
+
+	```sql
 	FROM (SELECT ST_Bin(0.5, ST_Point(longitude, latitude)) bin_id, * FROM earthquakes_new) bins
 	INSERT OVERWRITE TABLE agg_samp
 	SELECT ST_BinEnvelope(0.5, bin_id) shape, count(*) count
