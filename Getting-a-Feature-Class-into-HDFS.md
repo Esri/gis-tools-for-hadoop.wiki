@@ -7,6 +7,7 @@
 2. You will now use tools from the geoprocessing toolbox to move your table to a feature class. We recommend building a model [using model builder](http://help.arcgis.com/en/arcgisdesktop/10.0/pdf/creating-tools-in-modelbuilder-tutorial.pdf). Drag two tools from your toolbox into the model: `Features to JSON` and `Copy to HDFS`. 
 
     ![](TutorialImages/image1F2H.png)
+    ![](image1F2H.png)
 
 3. Start hive in your terminal and add the appropriate jars (similar to the [sample example](https://github.com/Esri/gis-tools-for-hadoop/tree/master/samples/point-in-polygon-aggregation-hive)):
       
@@ -18,7 +19,7 @@
 
 4. Double click on the `Features to JSON` tool in your model.
 
-    ![](TutorialImages/image2F2H.png)
+    
 	|||
 	|---------|----------|----------|
 	|Input Features (Box 1) :  |	        This is the input feature you would like to send to HDFS|
