@@ -6,7 +6,7 @@
 
 2. You will now use tools from the geoprocessing toolbox to move your table to a feature class. We recommend building a model [using model builder](http://help.arcgis.com/en/arcgisdesktop/10.0/pdf/creating-tools-in-modelbuilder-tutorial.pdf). Drag two tools from your toolbox into the model: `Features to JSON` and `Copy to HDFS`. 
 
-    ![](image1F2H.png)
+    ![](TutorialImages/image1F2H.png)
 
 3. Start hive in your terminal and add the appropriate jars (similar to the [sample example](https://github.com/Esri/gis-tools-for-hadoop/tree/master/samples/point-in-polygon-aggregation-hive)):
       
@@ -18,7 +18,7 @@
 
 4. Double click on the `Features to JSON` tool in your model.
 
-    ![](image2F2H.png)
+    ![](TutorialImages/image2F2H.png)
 	|||
 	|---------|----------|----------|
 	|Input Features (Box 1) :  |	        This is the input feature you would like to send to HDFS|
@@ -30,7 +30,7 @@
 
 5. Open the .json file in a text editor (right click> edit!) you just generated (if you forget where, just double click the tool you ran).
 
-    ![](image3F2H.png)
+    ![](TutorialImages/image3F2H.png)
 
      >    In the file look at the attributes - these will be the attribute names you use when generating your table. In this example we will have "count" and "geometry".
 
@@ -46,11 +46,11 @@
 
 7. In hive type:  `describe formatted table_name` , where `table_name` is the table you generated in Step 6 (i.e. `describe formatted input_ex`).
 
-    ![](image4F2H.png)
+    ![](TutorialImages/image4F2H.png)
 
-    ![](image5F2H.png)
+    ![](TutorialImages/image5F2H.png)
 
-    ![](image6F2H.png)
+    ![](TutorialImages/image6F2H.png)
 
     Double click on the `Copy to HDFS` tool.
 
