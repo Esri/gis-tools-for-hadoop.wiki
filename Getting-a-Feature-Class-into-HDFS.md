@@ -17,6 +17,7 @@
       
 
 4. Double click on the `Features to JSON` tool in your model.
+    ![](TutorialImages/Image2F2H.png)
 
     
 	|||
@@ -30,7 +31,7 @@
 
 5. Open the .json file in a text editor (right click> edit!) you just generated (if you forget where, just double click the tool you ran).
 
-    ![](TutorialImages/image3F2H.png)
+    ![](TutorialImages/Image3F2H.png)
 
      >    In the file look at the attributes - these will be the attribute names you use when generating your table. In this example we will have "count" and "geometry".
 
@@ -46,11 +47,11 @@
 
 7. In hive type:  `describe formatted table_name` , where `table_name` is the table you generated in Step 6 (i.e. `describe formatted input_ex`).
 
-    ![](TutorialImages/image4F2H.png)
+    ![](TutorialImages/Image4F2H.png)
 
-    ![](TutorialImages/image5F2H.png)
+    ![](TutorialImages/Image5F2H.png)
 
-    ![](TutorialImages/image6F2H.png)
+    ![](TutorialImages/Image6F2H.png)
 
     Double click on the `Copy to HDFS` tool.
 
