@@ -1,5 +1,6 @@
 # Getting the results of a Hive query into ArcGIS
-
+> This tutorial will take a Hive query and export it to ArcGIS. The opposite direction, moving a feature to HDFS  [here](https://github.com/Esri/gis-tools-for-hadoop/wiki/Getting-a-Feature-Class-into-HDFS).
+    
 > If you have already generated a JSON table using a query, skip to step 5. 
 
 1. 	Start the hive command line and add the functions and jar files [similar to the [sample example](https://github.com/Esri/gis-tools-for-hadoop/tree/master/samples/point-in-polygon-aggregation-hive) for steps 1-4]:
