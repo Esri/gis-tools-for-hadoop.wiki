@@ -65,5 +65,5 @@
 
    Run this tool.
 
-8. In hive your table will now be populated witht he features. You can check by doing a simple select statement:
-`SELECT * from inpuut_ex limit 2;`
+8. In hive your table will now be populated with the features. You can check by doing a simple select statement:
+`SELECT * from input_ex limit 2;`
