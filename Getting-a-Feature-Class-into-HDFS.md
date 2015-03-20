@@ -1,4 +1,4 @@
-# Getting a Feature Class into HDFS
+# Copying a Feature Class to HDFS
 
 > This tutorial will take a feature class and export it to HDFS. The opposite direction, moving tables from HDFS to a feature is [here](https://github.com/Esri/gis-tools-for-hadoop/wiki/Getting-the-results-of-a-Hive-query-into-ArcGIS).
 
