@@ -1,6 +1,6 @@
 # Aggregating CSV Data (Spatial Binning) 
 
-> This tutorial will show you how to take a CSV file containing latitude and longitude information -> copy it to HDFS -> aggregate the data into bins for a useful visual analysis. 
+> This tutorial will show you how to take a CSV file containing latitude and longitude information -> copy it to HDFS -> aggregate the dataset into bins for a useful visual analysis. 
     
 ![](Agg_taxi.JPG)
 
