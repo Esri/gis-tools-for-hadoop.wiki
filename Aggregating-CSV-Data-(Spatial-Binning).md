@@ -4,7 +4,7 @@
     
 ![](Agg_taxi.JPG)
 
-1. The sample data being used is 2013 NYC taxi data from. This data is [freely available](http://www.andresmh.com/nyctaxitrips/) for download. For this tutorial, we will only download trip_data_1.csv.zip for simplicity.
+1. The sample data being used is 2013 NYC taxi data. This data is [freely available](http://www.andresmh.com/nyctaxitrips/) for download. For this tutorial, we will only download trip_data_1.csv.zip for simplicity.
 
 2. Downloaded the data, unzip it and store it on your cluster. I am storing mine in `gis-tools-for-hadoop/samples/data/taxi-data`
 
@@ -42,7 +42,7 @@
 		ROW FORMAT delimited fields terminated by ',' STORED AS textfile
 		tblproperties ("skip.header.line.count"="1");
 		
-> I found the schema of the data by typing in the terminal (not hive) `head -2 trip_data_1.csv > header_taxi.csv ` and then viewing the resulting csv. You can always find out what folder you are currently in by typing `pwd`.
+> I found the schema of the data by typing in the terminal (not hive) `head -2 trip_data_1.csv > header_taxi.csv ` and then viewing the resulting CSV. You can always find out what folder you are currently in by typing `pwd`.
 
 6. Check that the table was made correctly:
 		describe taxi_demo;
@@ -57,7 +57,7 @@
 		create temporary function ST_Point as 'com.esri.hadoop.hive.ST_Point';
 		create temporary function ST_BinEnvelope as 'com.esri.hadoop.hive.ST_BinEnvelope';
 		
->Note: A full list of UDFs can be [found here](https://github.com/Esri/spatial-framework-for-hadoop/blob/master/hive/function-ddl.sql) 
+> A full list of Hive UDFs can be [found here](https://github.com/Esri/spatial-framework-for-hadoop/blob/master/hive/function-ddl.sql) 
 
 9.  Try out the aggregation: 
 
@@ -65,12 +65,13 @@
 		SELECT ST_BinEnvelope(0.001, bin_id) shape,
 		COUNT(*) count
 		GROUP BY bin_id;
+> 0.001 refers to 0.001 degrees (the unit the data is in). This can easily be changed if you want less or more detail. 
 		
 10. If it ran without errors, create a new hive table to save the results to: 
 
 	drop table taxi_agg;
 
-	CREATE TABLE taxi_agg(area binary, count double)
+	CREATE TABLE taxi_agg(area BINARY, count DOUBLE)
 	ROW FORMAT SERDE 'com.esri.hadoop.hive.serde.JsonSerde'              
 	STORED AS INPUTFORMAT 'com.esri.json.hadoop.EnclosedJsonInputFormat'
 	OUTPUTFORMAT 'org.apache.hadoop.hive.ql.io.HiveIgnoreKeyTextOutputFormat';
@@ -82,4 +83,4 @@
 		SELECT ST_BinEnvelope(0.001, bin_id) shape, COUNT(*) count
 		GROUP BY bin_id;
 
-12. To view the new table results in ArcMap follow steps 5:9 in the Geoprocessing Tools for Hadoop tutorial.[Geoprocessing tools for Hadoop tutorial.](https://github.com/Esri/gis-tools-for-hadoop/wiki/Getting-the-results-of-a-Hive-query-into-ArcGIS) 
+12. To view the new table results in ArcMap follow steps 5:9 in the [Geoprocessing tools for Hadoop tutorial.](https://github.com/Esri/gis-tools-for-hadoop/wiki/Getting-the-results-of-a-Hive-query-into-ArcGIS) 
