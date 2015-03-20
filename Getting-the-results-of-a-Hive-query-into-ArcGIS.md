@@ -51,15 +51,15 @@
 5. If you have not already done so, download the Geoprocessing Toolbox and follow the given [Instructions](https://github.com/Esri/geoprocessing-tools-for-hadoop). 
 
 6. You will now use tools from the geoprocessing toolbox to move your table to a feature class. We recommend building a model [using model builder](http://help.arcgis.com/en/arcgisdesktop/10.0/pdf/creating-tools-in-modelbuilder-tutorial.pdf) and drag two tools from your toolbox into the model: `Copy from HDFS` and `JSON to Features`. 
-7. ![](TutorialImages/Image1H2F.png)
+7. ![](TutorialImages/image1H2F.png)
 
 	Double click on the `Copy from HDFS` tool.
 
 	In hive type:  `describe formatted table_name` , where `table_name` is the table you generated in Step 4 (i.e. `describe formatted agg_samp`).
 
 
-	![](TutorialImages/Image2H2F.png)
-	![](TutorialImages/Image3H2F.png)
+	![](TutorialImages/image2H2F.png)
+	![](TutorialImages/image3H2F.png)
 
 	|||
 	|---------|----------|----------|
@@ -71,7 +71,7 @@
 	
 8. Double click on `JSON to Features` tool
 
-	![](TutorialImages/Image4H2F.png)
+	![](TutorialImages/image4H2F.png)
 
 	|||
 	|---------|----------|----------|
