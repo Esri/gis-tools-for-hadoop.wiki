@@ -45,6 +45,7 @@
      > I found the schema of the data by typing in the terminal (not hive) `head -2 trip_data_1.csv > header_taxi.csv ` and then viewing the resulting CSV. You can always find out what folder you are currently in by typing `pwd`.
 
 6. Check that the table was made correctly:
+
 		describe taxi_demo;
 		
 7. Load the taxi CSV data into the table:
@@ -69,12 +70,12 @@
 		
 10. If it ran without errors, create a new hive table to save the results to: 
 
-	drop table taxi_agg;
+	        drop table taxi_agg;
 
-	CREATE TABLE taxi_agg(area BINARY, count DOUBLE)
-	ROW FORMAT SERDE 'com.esri.hadoop.hive.serde.JsonSerde'              
-	STORED AS INPUTFORMAT 'com.esri.json.hadoop.EnclosedJsonInputFormat'
-	OUTPUTFORMAT 'org.apache.hadoop.hive.ql.io.HiveIgnoreKeyTextOutputFormat';
+	        CREATE TABLE taxi_agg(area BINARY, count DOUBLE)
+	        ROW FORMAT SERDE 'com.esri.hadoop.hive.serde.JsonSerde'              
+	        STORED AS INPUTFORMAT 'com.esri.json.hadoop.EnclosedJsonInputFormat'
+	        OUTPUTFORMAT 'org.apache.hadoop.hive.ql.io.HiveIgnoreKeyTextOutputFormat';
 	
 11. Rerun the query, and save the results to the new table `taxi_agg`:
 
