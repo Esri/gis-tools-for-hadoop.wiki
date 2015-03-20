@@ -4,9 +4,9 @@
     
 ![](Agg_taxi.JPG)
 
-1. The sample data being used is 2013 NYC taxi data. This data is [freely available](http://www.andresmh.com/nyctaxitrips/) for download. For this tutorial, we will only download trip_data_1.csv.zip for simplicity.
+1. The sample data being used is 2013 NYC taxi data. This dataset is [freely available](http://www.andresmh.com/nyctaxitrips/) for download. For this tutorial, we will only download trip_data_1.csv.zip for simplicity.
 
-2. Downloaded the data, unzip it and store it on your cluster. I am storing mine in `gis-tools-for-hadoop/samples/data/taxi-data`
+2. Downloaded trip_data_1.csv.zip, unzip it and store it on your cluster. I am storing mine in `gis-tools-for-hadoop/samples/data/taxi-data`
 
 3. Open your terminal (windows use Cygwin) and move your folder containing the data from the local directory (`gis-tools-for-hadoop/samples/data/taxi-data`) to `hdfs` by using the put command. To do this make a folder (if necessary), and then move the folder containing the csv:
 	
