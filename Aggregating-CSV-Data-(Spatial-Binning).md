@@ -1,6 +1,8 @@
 # Aggregating CSV Data (Spatial Binning) 
 
 > This tutorial will show you how to take a CSV file containing latitude and longitude information -> copy it to HDFS -> aggregate the data into bins for a useful visual analysis. 
+    
+![](Agg_taxi.JPG)
 
 1. The sample data being used is 2013 NYC taxi data from. This data is [freely available](http://www.andresmh.com/nyctaxitrips/) for download. For this tutorial, we will only download trip_data_1.csv.zip for simplicity.
 
