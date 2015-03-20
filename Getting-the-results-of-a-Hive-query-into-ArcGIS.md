@@ -81,4 +81,4 @@
 
 
 9.	 Run the model, and add the new feature class to your map.
-         ![](TutorialImages/ModelH2F.png) 
+         ![](TutorialImages/ModelH2F.PNG) 
