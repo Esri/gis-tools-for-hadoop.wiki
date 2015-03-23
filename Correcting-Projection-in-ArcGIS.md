@@ -21,7 +21,7 @@ You may find that you have issues adding a basemap or another dataset when using
  
      right click the feature layer > Data > Export Data > Use the same coordinate system as: the data frame. 
 
-[This method was used in ArcCatalog for our blog post of Vehicle Trip discovery] (http://blogs.esri.com/esri/arcgis/2013/08/09/vehicle-trip-discovery-with-gis-tools-for-hadoop/#toarcmap)
+[A similar method was used in ArcCatalog for our blog post of Vehicle Trip discovery] (http://blogs.esri.com/esri/arcgis/2013/08/09/vehicle-trip-discovery-with-gis-tools-for-hadoop/#toarcmap)
 
 ## Method 2: Set the projection of the data
 > This method defines the projection of the feature layer. It will modify and save the coordinate system of your dataset.
