@@ -3,6 +3,7 @@
 
 **Tutorials**
 * [[How to Aggregate|Aggregating CSV Data (Spatial Binning)]]
+* [[Correcting Projection in ArcMap]]
 * [[Move data from HDFS -> ArcGIS|Getting the results of a Hive Query into ArcGIS]]
 * [[Move data from ArcGIS -> HDFS|Getting a Feature Class into HDFS]]
 
