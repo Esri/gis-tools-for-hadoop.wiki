@@ -1,9 +1,6 @@
 # Importing features into ArcMap with the correct projection
 
-You may find that you have issues adding a basemap or another dataset with a dataset from HDFS. This may be because you have not defined a spatial reference. You'll notice that if you add  the data defined by lat/long (a geographic coordinate system), instead of meters (like the basemap - a projected coordinate system.  It is very easy to fix this problem.
-
-There are two easy ways to fix this and view your data properly. As you can see in the bottom right corner of ArcMap, there are unknown units - which is why you will get an error when trying to add a basemap.
-
+You may find that you have issues adding a basemap or another dataset when using a feature in ArcMap that was generated in HDFS. This may be because you have not defined a spatial reference. There are two simple ways to fix this and view your data properly. As you can see in the bottom right corner of ArcMap (when you have added your data), there are unknown units - which is why you will get an error when trying to add a basemap.
 
 ##Method 1: Define the data frame projection
 > This method sets the data frame coordinate system. It will not modify or save the coordinate system of your dataset.
