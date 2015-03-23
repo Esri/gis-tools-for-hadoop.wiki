@@ -5,7 +5,7 @@ You may find that you have issues adding a basemap or another dataset with a dat
 There are two easy ways to fix this and view your data properly. As you can see in the bottom right corner of ArcMap, there are unknown units - which is why you will get an error when trying to add a basemap.
 
 
-#Method 1: Define the data frame projection
+##Method 1: Define the data frame projection
 > This method sets the data frame coordinate system. It will not modify or save the coordinate system of your dataset.
 
 1. Create a new data frame:
@@ -26,7 +26,7 @@ There are two easy ways to fix this and view your data properly. As you can see 
 
 [This method was used for our blog post of Vehicle Trip discovery] (http://blogs.esri.com/esri/arcgis/2013/08/09/vehicle-trip-discovery-with-gis-tools-for-hadoop/#toarcmap)
 
-# Method 2: Set the projection of the data
+## Method 2: Set the projection of the data
 > This method defines the projection of the feature layer. It will modify and save the coordinate system of your dataset.
 
 1. Add your data to a new data frame.
