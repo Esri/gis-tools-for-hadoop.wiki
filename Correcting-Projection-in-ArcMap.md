@@ -36,6 +36,6 @@ You may find that you have issues adding a basemap or another dataset when using
 
      You will now have data with the projection set, ready to use in any map!
      
-# More Information
+### More Information
 
 [There is a lot of information on Projections at the ArcGIS help pages](http://resources.arcgis.com/en/help/main/10.1/index.html#//003r0000000q000000)
