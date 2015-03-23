@@ -6,6 +6,8 @@ You will want to try out the [samples first](https://github.com/Esri/gis-tools-f
 
 * ***NEW*** : [[Aggregating CSV Data (Spatial Binning) ]] : This tutorial goes through the steps of aggregating big data into square bins to simplify the information.
 
+* ***NEW***: [[Correcting Projection in ArcMap]] : This tutorial goes through two methods of making sure unprojected data from HDFS is properly projected in ArcMap.
+
 * [[Getting the results of a Hive query into ArcGIS]] : This tutorial goes through the steps of using the Geoprocessing tools in ArcGIS to move your data from HDFS to ArcMap, where you can then display your data, as well as perform further analysis. 
 
 * [[Getting a Feature Class into HDFS]] : This tutorial goes through the steps of moving local data (stored as shp or a feature class) to HDFS, which allows you to complete distributed analytics. 
