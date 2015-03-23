@@ -1,11 +1,13 @@
-Welcome to the hadoop-spatial-tools wiki! Here you will find some tutorials to get you started.
+Welcome to the gis-tools-for-hadoop wiki! Here you will find some tutorials on using gis-tools for-hadoop to help get you started.
 
-You will want to try out the [samples first](https://github.com/Esri/gis-tools-for-hadoop/tree/master/samples), to make sure everything is set up properly 
+You will want to try out the [samples first](https://github.com/Esri/gis-tools-for-hadoop/tree/master/samples), to make sure everything is set up properly. 
 
 # Tutorials 
 
-* ***new*** : [[Aggregating CSV Data (Spatial Binning) ]]
-* [[Getting the results of a Hive query into ArcGIS]]
-* [[Getting a Feature Class into HDFS]]
+* ***NEW*** : [[Aggregating CSV Data (Spatial Binning) ]] : This tutorial goes through the steps of aggregating big data into square bins to simplify the information.
+
+* [[Getting the results of a Hive query into ArcGIS]] : This tutorial goes through the steps of using the Geoprocessing tools in ArcGIS to move your data from HDFS to ArcMap, where you can then display your data, as well as perform further analysis. 
+
+* [[Getting a Feature Class into HDFS]] : This tutorial goes through the steps of moving local data (stored as shp or a feature class) to HDFS, which allows you to complete distributed analytics. 
 
 
