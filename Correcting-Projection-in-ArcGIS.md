@@ -1,4 +1,4 @@
-# Importing features into ArcMap with the correct projection
+# Importing features into ArcGIS with the correct projection
 
 You may find that you have issues adding a basemap or another dataset when using a feature in ArcMap that was generated in HDFS. This may be because you have not defined a spatial reference. There are two simple ways to fix this and view your data properly. As you can see in the bottom right corner of ArcMap (when you have added your data), there are unknown units - which is why you will get an error when trying to add a basemap.
 
