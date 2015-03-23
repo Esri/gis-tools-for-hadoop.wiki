@@ -4,7 +4,7 @@
     
 ![](Agg_taxi.JPG)
 
-1. The sample data being used is 2013 NYC taxi data. This dataset is [freely available](http://www.andresmh.com/nyctaxitrips/) for download. For this tutorial, we will only download trip_data_1.csv.zip for simplicity.
+1. The sample data being used are 2013 NYC taxi data. This dataset is [freely available](http://www.andresmh.com/nyctaxitrips/) for download. For this tutorial, we will only download trip_data_1.csv.zip for simplicity.
 
 2. Downloaded trip_data_1.csv.zip, unzip it and store it on your cluster. I am storing mine in `gis-tools-for-hadoop/samples/data/taxi-data`
 
