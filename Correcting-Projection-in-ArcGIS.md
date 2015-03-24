@@ -1,6 +1,12 @@
 # Importing features into ArcGIS with the correct projection
 
-You may find that you have issues adding a basemap or another dataset when using a feature in ArcMap that was generated in HDFS. This may be because you have not defined a spatial reference. There are two simple ways to fix this and view your data properly. As you can see in the bottom right corner of ArcMap (when you have added your data), there are unknown units - which is why you will get an error when trying to add a basemap.
+You may find that you have issues adding a basemap or another dataset when using a feature in ArcMap that was generated in HDFS. This may be because you have not defined a spatial reference. 
+
+![](ProjImages/NoBaseMap.PNG)
+
+There are two simple ways to fix this and view your data properly. As you can see in the bottom right corner of ArcMap (when you have added your data), there are unknown units - which is why you will get an error when trying to add a basemap.
+
+![](ProjImages/UnknownUnits.PNG)
 
 ##Method 1: Define the data frame projection
 > This method sets the data frame coordinate system. It will not modify or save the coordinate system of your dataset.
@@ -12,7 +18,9 @@ You may find that you have issues adding a basemap or another dataset when using
 2. Set the coordinate System of your data frame:
 
     Right click the new data frame > Properties > Coordinate Systems > Select your coordinate System (I am using GCS>World> WGS84) > Select OK
- 
+
+![](ProjImages/saveDataFrame.PNG)
+
 3.  Add you data to the data frame (press ok if there is an error).
 
     It will automatically project on the fly - you can now add a basemap or other data.
@@ -25,6 +33,8 @@ You may find that you have issues adding a basemap or another dataset when using
 
 ## Method 2: Set the projection of the data
 > This method defines the projection of the feature layer. It will modify and save the coordinate system of your dataset.
+
+![](ProjImages/ModelM2.PNG)
 
 1. Add your data to a new data frame.
 
