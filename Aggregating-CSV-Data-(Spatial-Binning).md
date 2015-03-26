@@ -1,7 +1,9 @@
 # Aggregating CSV Data (Spatial Binning) 
 
 > This tutorial will show you how to take a CSV file containing latitude and longitude information -> copy it to HDFS -> aggregate the dataset into bins for a useful visual analysis. 
-    
+
+> [View the](http://blogs.esri.com/esri/arcgis/2015/03/25/new-spatial-aggregation-tutorial-for-gis-tools-for-hadoop/) corresponding blog post. 
+
 ![](Agg_taxi.JPG)
 
 1. The sample data being used are 2013 NYC taxi data. This dataset is [freely available](http://www.andresmh.com/nyctaxitrips/) for download. For this tutorial, we will only download trip_data_1.csv.zip for simplicity.
