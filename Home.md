@@ -6,7 +6,7 @@ To get a general overview of the toolset, check out the [front page](http://esri
 
 # Tutorials 
 
-* ***NEW*** : [[GIS Tools for Hadoop for Beginners]]: A tutorial for anyone new to Hadoop. A very quick intro on how to setup your own cluster using a virtual machine and begin using GIS Tools for Hadoop. 
+* ***NEW*** : [[GIS Tools for Hadoop for Beginners]]: A tutorial for anyone new to Hadoop. A very quick intro on how to setup your own cluster using a virtual machine (we use VirtualBox with the Hortonworks Sandbox) and begin using GIS Tools for Hadoop. 
 
 * ***NEW*** : [[Aggregating CSV Data (Spatial Binning) ]] : This tutorial goes through the steps of aggregating big data into square bins to simplify the information.
 
