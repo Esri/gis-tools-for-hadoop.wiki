@@ -44,7 +44,8 @@ Once a ping has been returned, you can push `Ctrl + C` to stop the responses. Ma
 9. In Virtual box type : 
 
    `git clone git@xxx.xx.xxx.xxx:Esri/gis-tools-for-hadoop.git` where `xxx.xx.xxx.xxx` is the IP address from Step 8 (GitHub's IP)
-
+ > Here it would be 190.30.252.131
+ 
  ![](BegTutorialImages/Image4.png)
 
 10. You have now cloned (copied locally) the GIS-Tools-for-Hadoop toolkit. If you would like to complete everything in Cygwin - which will be much easier for copying and pasting continue on, if not, skip to step 14.
