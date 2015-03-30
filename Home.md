@@ -2,6 +2,8 @@ Welcome to the gis-tools-for-hadoop wiki! Here you will find some tutorials on u
 
 You will want to try out the [samples first](https://github.com/Esri/gis-tools-for-hadoop/tree/master/samples), to make sure everything is set up properly. 
 
+To get a general overview of the toolset, check out the [front page](http://esri.github.io/gis-tools-for-hadoop/).
+
 # Tutorials 
 
 * ***NEW*** : [[GIS Tools for Hadoop for Beginners]]: A tutorial for anyone new to Hadoop. A very quick intro on how to setup your own cluster using a virtual machine and begin using GIS Tools for Hadoop. 
