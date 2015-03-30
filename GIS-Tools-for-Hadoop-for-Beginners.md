@@ -5,7 +5,6 @@ This tutorial will walk you through the steps of setting up a virtual machine (V
 - A virtual machine with a Hadoop Environment. We used the [Hortonworks Sandbox](http://hortonworks.com/products/hortonworks-sandbox/#overview) with [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 
   >At the time of writing, we had errors installing HDP v2.2, while HDP v2.1 worked well
-- A GitHub account (free and public is ok)
 
 Once you have downloaded a VM and Hadoop Environment, complete the set-up instructions by following the steps in the installation [guide](http://hortonworks.com/products/hortonworks-sandbox/#install). 
 
