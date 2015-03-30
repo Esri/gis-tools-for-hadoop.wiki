@@ -37,19 +37,19 @@ Once you have downloaded a Virtual Machine(VM) and Hadoop Environment, complete 
  
  ![](BegTutorialImages/Image3.png)
  
-8. You are now going to [clone the github repository](http://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository). Since VirtualBox does not recognise the web address "github.com" we will need to find the IP address of github.com. I either windows command prompt or cygwin type: `ping github.com`
-Once a ping has been returned, you can push `Ctrl + C` to stop the responses. Make note of the IP address. 
-
-9. In Virtual box type : 
-
-   `git clone git@xxx.xx.xxx.xxx:Esri/gis-tools-for-hadoop.git` where `xxx.xx.xxx.xxx` is the IP address from Step 8 (GitHub's IP)
+8. You are now going to [clone the github repository](http://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository). Since VirtualBox does not recognise the web address "www.github.com" we will need to find the IP address of github.com. In either Windows Command Prompt or Cygwin type: `ping github.com`
+Once a ping has been returned, push `Ctrl + C` to stop the responses. Make note of the IP address. 
  > Here it would be 190.30.252.131
  
  ![](BegTutorialImages/Image4.png)
 
-10. You have now cloned (copied locally) the GIS-Tools-for-Hadoop toolkit. If you would like to complete everything in Cygwin - which will be much easier for copying and pasting continue on, if not, skip to step 14.
+9. In Virtual box type : 
 
-11. In Cygwin type `ssh root@127.0.0.1 -p 2222` (which we found in step 2)
+   `git clone git@xxx.xx.xxx.xxx:Esri/gis-tools-for-hadoop.git` where `xxx.xx.xxx.xxx` is the IP address from Step 8.
+
+10. You have now cloned the GIS Tools for Hadoop toolkit. If you would like to work in Cygwin (which is much easier to use): continue on, if not: skip to step 14.
+
+11. In Cygwin type `ssh root@127.0.0.1 -p 2222` (From Step 2)
 
  ![](BegTutorialImages/Image5.png)
 
@@ -57,7 +57,6 @@ Once a ping has been returned, you can push `Ctrl + C` to stop the responses. Ma
 
 13. Change directories if needed (`cd esri-git`)
 
-
-14.  You are now able to complete the the [sample](https://github.com/Esri/gis-tools-for-hadoop/tree/master/samples/point-in-polygon-aggregation-hive), which will make sure everything was installed correctly and help you become familiar with the framework.
+14.  You are now able to complete the the [sample](https://github.com/Esri/gis-tools-for-hadoop/tree/master/samples/point-in-polygon-aggregation-hive). Completing the sample succesfully means that everything is installed correctly, and will give you a good intro of how to use the framework.
 
 
