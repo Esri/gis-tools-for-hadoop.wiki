@@ -1,20 +1,20 @@
 #Tryout out GIS Tools for Hadoop with a Virtual Machine
-This tutorial will walk you through the steps of setting up a virtual machine and running GIS Tools for Hadoop - without a cluster! This example is oriented towards users using Windows. 
+This tutorial will walk you through the steps of setting up a virtual machine (VM) and running GIS Tools for Hadoop - without a cluster! This example is oriented towards users using Windows. 
 
 ##Requirements
-- A Virtual machine with a Hadoop Environment. We used the [Hortonworks Sandbox](http://hortonworks.com/products/hortonworks-sandbox/#overview) with [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
+- A virtual machine with a Hadoop Environment. We used the [Hortonworks Sandbox](http://hortonworks.com/products/hortonworks-sandbox/#overview) with [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 
   >At the time of writing, we had errors installing HDP v2.2, while HDP v2.1 worked well
 - A GitHub account (free and public is ok)
 
-Once you have downloaded a Virtual Machine(VM) and Hadoop Environment, complete the set-up instructions by following the steps in the installation [guide](http://hortonworks.com/products/hortonworks-sandbox/#install). 
+Once you have downloaded a VM and Hadoop Environment, complete the set-up instructions by following the steps in the installation [guide](http://hortonworks.com/products/hortonworks-sandbox/#install). 
 
 ###Optional
 - [Cygwin](https://cygwin.com/install.html)
 
 ##Instructions
 
-1. Open the Virtual Machine and click the green`show` arrow, your VirtualBox should look like:
+1. Open the VM and click the green`show` arrow, your VirtualBox should look like:
 
  ![](BegTutorialImages/Image1.png)
    
@@ -43,7 +43,7 @@ Once a ping has been returned, push `Ctrl + C` to stop the responses. Make note 
  
  ![](BegTutorialImages/Image4.png)
 
-9. In Virtual box type : 
+9. In VirtualBox type : 
 
    `git clone git@xxx.xx.xxx.xxx:Esri/gis-tools-for-hadoop.git` where `xxx.xx.xxx.xxx` is the IP address from Step 8.
 
