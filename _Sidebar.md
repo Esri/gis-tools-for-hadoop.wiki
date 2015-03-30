@@ -2,6 +2,8 @@
 
 
 **Tutorials**
+
+* [[GIS-Tools-for-Hadoop-for-Beginners]]
 * [[How to Aggregate|Aggregating CSV Data (Spatial Binning)]]
 * [[Correcting Projection in ArcGIS]]
 * [[Move data from HDFS -> ArcGIS|Getting the results of a Hive Query into ArcGIS]]
