@@ -23,8 +23,8 @@ Once you have downloaded a virtual machine and Hadoop Environment, complete the 
 2. Make note of the IP address - this will allow you to access the sandbox using a secure shell (ssh) - which greatly increases the ease of use (like using the mouse for copy/paste).
 
    > ssh root@127.0.0.1 -p 2222
- 
- ![](BegTutorialImages/Image1.png)
+
+ ![](BegTutorialImages/Image2.png)
 
 3.  Type `Alt + F5` and complete the user `name: root` and `password: hadoop`
  
