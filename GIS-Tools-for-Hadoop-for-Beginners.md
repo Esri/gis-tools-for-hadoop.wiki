@@ -16,7 +16,7 @@ Once you have downloaded a virtual machine and Hadoop Environment, complete the 
 
 1. Open the Virtual Machine and click the show arrow, your Virtual Box should look like:
 
- ![](BegTutorialImages/Image1.PNG)
+ ![](BegTutorialImages/Image1.png)
    
    >   If you do not have the Hortonworks sandbox listed on the left, you will need to add it - follow the installation guide  [instructions](http://hortonworks.com/products/hortonworks-sandbox/#install).
 
@@ -24,7 +24,7 @@ Once you have downloaded a virtual machine and Hadoop Environment, complete the 
 
    > ssh root@127.0.0.1 -p 2222
  
- ![](BegTutorialImages/Image1.PNG)
+ ![](BegTutorialImages/Image1.png)
 
 3.  Type `Alt + F5` and complete the user `name: root` and `password: hadoop`
  
@@ -36,7 +36,7 @@ Once you have downloaded a virtual machine and Hadoop Environment, complete the 
 
 7. Type `cd esri-git`and you will enter the newly created directory
  
- ![](BegTutorialImages/Image3.PNG)
+ ![](BegTutorialImages/Image3.png)
  
 8. You are now going to [clone the github repository](http://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository). Since VirtualBox does not recognise the web address "github.com" we will need to find the IP address of github.com. I either windows command prompt or cygwin type: `ping github.com`
 Once a ping has been returned, you can push `Ctrl + C` to stop the responses. Make note of the IP address. 
@@ -45,13 +45,13 @@ Once a ping has been returned, you can push `Ctrl + C` to stop the responses. Ma
 
    `git clone git@xxx.xx.xxx.xxx:Esri/gis-tools-for-hadoop.git` where `xxx.xx.xxx.xxx` is the IP address from Step 8 (GitHub's IP)
 
- ![](BegTutorialImages/Image4.PNG)
+ ![](BegTutorialImages/Image4.png)
 
 10. You have now cloned (copied locally) the GIS-Tools-for-Hadoop toolkit. If you would like to complete everything in Cygwin - which will be much easier for copying and pasting continue on, if not, skip to step 14.
 
 11. In Cygwin type `ssh root@127.0.0.1 -p 2222` (which we found in step 2)
 
- ![](BegTutorialImages/Image5.PNG)
+ ![](BegTutorialImages/Image5.png)
 
 12. Enter the password: `hadoop`
 
