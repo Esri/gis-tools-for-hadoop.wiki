@@ -1,4 +1,4 @@
-#Tryout out GIS Tools for Hadoop with a Virtual Machine
+#Tryout GIS Tools for Hadoop with a Virtual Machine
 This tutorial will walk you through the steps of setting up a virtual machine (VM) and running GIS Tools for Hadoop - without a cluster! This example is oriented towards users using Windows. 
 
 ##Requirements
