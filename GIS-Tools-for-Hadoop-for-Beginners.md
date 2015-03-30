@@ -1,40 +1,39 @@
 #Tryout out GIS Tools for Hadoop with a Virtual Machine
-Many users want to try out the GIS tools for Hadoop, but don't have a cluster of their own. Here we show you the steps of trying out the GIS Tools for Hadoop using a Virtual Machine. This example is oreinted towards users using Windows. 
+This tutorial will walk you through the steps of setting up a virtual machine and running GIS Tools for Hadoop - without a cluster! This example is oriented towards users using Windows. 
 
 ##Requirements
-- A Virtual machine with a Hadoop Environment. We used the [Hortonwork Sandbox](http://hortonworks.com/products/hortonworks-sandbox/#overview) with [Virtual Box](https://www.virtualbox.org/wiki/Downloads)
+- A Virtual machine with a Hadoop Environment. We used the [Hortonworks Sandbox](http://hortonworks.com/products/hortonworks-sandbox/#overview) with [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 
-  >At the time of writing, we had errors installing HDP v2.2, while HDP v2.1 worked
+  >At the time of writing, we had errors installing HDP v2.2, while HDP v2.1 worked well
 - A GitHub account (free and public is ok)
 
-Once you have downloaded a virtual machine and Hadoop Environment, complete the set-up instructions for your virtual machine by following the installation [guide](http://hortonworks.com/products/hortonworks-sandbox/#install). 
+Once you have downloaded a Virtual Machine(VM) and Hadoop Environment, complete the set-up instructions by following the steps in the installation [guide](http://hortonworks.com/products/hortonworks-sandbox/#install). 
 
 ###Optional
 - [Cygwin](https://cygwin.com/install.html)
 
 ##Instructions
 
-1. Open the Virtual Machine and click the show arrow, your Virtual Box should look like:
+1. Open the Virtual Machine and click the green`show` arrow, your VirtualBox should look like:
 
  ![](BegTutorialImages/Image1.png)
    
-   >   If you do not have the Hortonworks sandbox listed on the left, you will need to add it - follow the installation guide  [instructions](http://hortonworks.com/products/hortonworks-sandbox/#install).
+   >   If you do not have the Hortonworks Sandbox listed on the left, you will need to add it - follow the installation guide  [instructions](http://hortonworks.com/products/hortonworks-sandbox/#install).
 
-2. Make note of the IP address - this will allow you to access the sandbox using a secure shell (ssh) - which greatly increases the ease of use (like using the mouse for copy/paste).
-
+2. Make note of the IP address - this will allow you to access the Sandbox later using ssh.
    > ssh root@127.0.0.1 -p 2222
 
  ![](BegTutorialImages/Image2.png)
 
-3.  Type `Alt + F5` and complete the user `name: root` and `password: hadoop`
+3.  Type `Alt + F5` and complete the `username: root` and `password: hadoop`.
  
-4. Type `ls` and push enter, and you will see the files listed in the folder root.
+4. Type `ls` and push enter, you will see the files listed in the folder `root`.
 
-5. We will make a folder named `esri-git` to hold the github project, type: `mkdir esri-git` and push enter.
+5. Make a folder named `esri-git` to hold the github project, type: `mkdir esri-git` and push enter.
 
 6. Type `ls` and enter again and you will see the newly created folder.
 
-7. Type `cd esri-git`and you will enter the newly created directory
+7. Type `cd esri-git` to enter the newly created directory.
  
  ![](BegTutorialImages/Image3.png)
  
