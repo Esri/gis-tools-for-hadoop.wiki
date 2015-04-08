@@ -11,6 +11,8 @@ Once you have downloaded a VM and Hadoop Environment, complete the set-up instru
 ###Optional
 - [Cygwin](https://cygwin.com/install.html)
 
+In addition the Cygwin openssh plugin (not turned on by default in standard install) is required to prevent errors.
+
 ##Instructions
 
 1. Open the VM and click the green`show` arrow, your VirtualBox should look like:
@@ -57,5 +59,4 @@ Once a ping has been returned, push `Ctrl + C` to stop the responses. Make note 
 13. Change directories if needed (`cd esri-git`)
 
 14.  You are now able to complete the the [sample](https://github.com/Esri/gis-tools-for-hadoop/tree/master/samples/point-in-polygon-aggregation-hive). Completing the sample succesfully means that everything is installed correctly, and will give you a good intro of how to use the framework.
-
 
