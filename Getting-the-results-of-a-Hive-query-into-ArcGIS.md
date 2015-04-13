@@ -17,13 +17,13 @@
 
 2. Generate your earthquake table and remove the first row of null values:
 	```sql
-	CREATE TABLE IF NOT EXISTS earthquakes (event_date STRING, latitude DOUBLE, longitude DOUBLE, magnitude DOUBLE)
+	CREATE TABLE IF NOT EXISTS earthquakes (earthquake_date STRING, latitude DOUBLE, longitude DOUBLE, magnitude DOUBLE)
 	ROW FORMAT DELIMITED FIELDS TERMINATED BY ',';
 	LOAD DATA LOCAL INPATH './earthquakes.csv' OVERWRITE INTO TABLE earthquakes;
 	```
 
 	```sql
-	CREATE TABLE earthquakes_new(event_date STRING, latitude DOUBLE, longitude DOUBLE, magnitude DOUBLE);
+	CREATE TABLE earthquakes_new(earthquake_date STRING, latitude DOUBLE, longitude DOUBLE, magnitude DOUBLE);
 	INSERT OVERWRITE TABLE earthquakes_new
 	SELECT event_date, latitude, longitude, magnitude
 	FROM earthquakes
