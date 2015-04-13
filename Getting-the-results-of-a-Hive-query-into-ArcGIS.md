@@ -1,4 +1,4 @@
-# Getting the results of a Hive query into ArcGIS
+# Move data from Hive -> ArcGIS
 > **There are extra steps if you are using a VM : See [Issue 22](https://github.com/Esri/gis-tools-for-hadoop/issues/22) for further details**
 
 > This tutorial will take a Hive query and export it to ArcGIS. The opposite direction, moving a feature to HDFS  [here](https://github.com/Esri/gis-tools-for-hadoop/wiki/Getting-a-Feature-Class-into-HDFS).
