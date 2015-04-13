@@ -1,4 +1,6 @@
 # Getting the results of a Hive query into ArcGIS
+> **There are extra steps if you are using a VM**
+
 > This tutorial will take a Hive query and export it to ArcGIS. The opposite direction, moving a feature to HDFS  [here](https://github.com/Esri/gis-tools-for-hadoop/wiki/Getting-a-Feature-Class-into-HDFS).
     
 > If you have already generated a JSON table using a query, skip to step 5. 
@@ -50,6 +52,8 @@
 	```
 5. If you have not already done so, download the Geoprocessing Toolbox and follow the given [Instructions](https://github.com/Esri/geoprocessing-tools-for-hadoop). 
 
+ 
+
 6. You will now use tools from the geoprocessing toolbox to move your table to a feature class. We recommend building a model [using model builder](http://help.arcgis.com/en/arcgisdesktop/10.0/pdf/creating-tools-in-modelbuilder-tutorial.pdf) and drag two tools from your toolbox into the model: `Copy from HDFS` and `JSON to Features`. 
 7. ![](TutorialImages/image1H2F.png)
 
@@ -57,18 +61,19 @@
 
 	In hive type:  `describe formatted table_name` , where `table_name` is the table you generated in Step 4 (i.e. `describe formatted agg_samp`).
 
-
 	![](TutorialImages/image2H2F.png)
 	![](TutorialImages/image3H2F.png)
 
-	|||
-	|---------|----------|----------|
-	|HDFS server hostname (Box 1): |	        This is your name node found above|
-	|HDFS TCP port number ( Box 2):| 	Use the default unless you know another value|
-	|HDFS username (Box 3):|  		In the terminal type: whoami [exit hive first]|
-	|HDFS remote file (Box 4):| 	Use everything after and including the single slash (above)|
-	|Output Local File (Box 5):|		Save it to a file, add .json on the end|
-	
+	||Standalone Cluster|Using a VM|
+	|---------|----------|----------|--------|
+	|HDFS server hostname (Box 1): |	        This is your name node found above|'localhost', but make note of the name node as well|
+	|HDFS TCP port number ( Box 2):| 	Use the default unless you know another value|Use the default unless you know another value|
+	|HDFS username (Box 3):|  		In the terminal type: whoami [exit hive first]|root|
+	|HDFS remote file (Box 4):| 	Use everything after and including the single slash (above)|Use everything after and including the single slash (above)|
+	|Output Local File (Box 5):|		Save it to a file, add .json on the end|Save it to a file, add .json on the end|
+
+ **VM Steps**: You need to add your VM as localhost. Follow [these steps](http://helpdeskgeek.com/windows-7/windows-7-hosts-file/) and add the line `127.0.0.1 sandbox.hortonworks.com` to the file and save. If you aren't using Hortonworks - this is the namenode you found for box 1 above. 	
+
 8. Double click on `JSON to Features` tool
 
 	![](TutorialImages/image4H2F.png)
