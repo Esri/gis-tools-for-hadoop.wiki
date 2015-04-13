@@ -72,8 +72,8 @@
 	|HDFS remote file (Box 4):| 	Use everything after and including the single slash (above)|Use everything after and including the single slash (above)|
 	|Output Local File (Box 5):|		Save it to a file, add .json on the end|Save it to a file, add .json on the end|
 
- **VM Steps**: You need to add your VM as localhost. Follow [these steps](http://helpdeskgeek.com/windows-7/windows-7-hosts-file/) and add the line `127.0.0.1 sandbox.hortonworks.com` to the file and save. ![](TutorialImages/hosts.png) If you aren't using Hortonworks - this is the namenode you found for box 1 above. 	
- ![](TutorialImages/VMsteps.png)
+ **VM Steps**: You need to add your VM as localhost. Follow [these steps](http://helpdeskgeek.com/windows-7/windows-7-hosts-file/) and add the line `127.0.0.1 sandbox.hortonworks.com` to the file and save. ![](TutorialImages/hosts.PNG) If you aren't using Hortonworks - this is the namenode you found for box 1 above. 	
+ ![](TutorialImages/VMsteps.PNG)
 
 8. Double click on `JSON to Features` tool
 
@@ -90,4 +90,4 @@
          ![](TutorialImages/ModelH2F.PNG) 
 
 10. Your final result should look something like this (after updating the symbology) : 
- ![](TutorialImages/EarthquakesAgg.png)
+ ![](TutorialImages/EarthquakesAgg.PNG)
