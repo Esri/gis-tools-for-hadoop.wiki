@@ -11,7 +11,7 @@ Once you have downloaded a VM and Hadoop Environment, complete the set-up instru
 ###Optional
 - [Cygwin](https://cygwin.com/install.html)
 
-In addition the Cygwin openssh plugin (not turned on by default in standard install) is required to prevent errors.
+The openssh package is required with Cygwin (not turned on by default in standard install).
 
 ##Instructions
 
