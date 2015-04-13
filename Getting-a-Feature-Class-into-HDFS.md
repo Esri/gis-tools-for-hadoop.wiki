@@ -1,4 +1,5 @@
 # Copying a Feature Class to HDFS
+> **There are extra steps if you are using a VM - bolded below**
 
 > This tutorial will take a feature class and export it to HDFS. The opposite direction, moving tables from HDFS to a feature is [here](https://github.com/Esri/gis-tools-for-hadoop/wiki/Getting-the-results-of-a-Hive-query-into-ArcGIS).
 
@@ -55,13 +56,16 @@
 
     Double click on the `Copy to HDFS` tool.
 
-    |||
-    |---------|----------|----------|
-    |Input local file (Box 1): |	        This is your .json file from your first tool|
-    |HDFS server name ( Box 2):| 	This is your namenode, you can find this information using the `describe formatted` command above|
-    |HDFS TCP port number (Box 3)| Accept the default|
-    |HDFS username (Box 4):|  		In the terminal type: `whoami` [exit hive first], or in the describe command under `owner` |
-    |HDFS remote file (Box 4):| 	Use everything after and including the single slash from the location (above), and add a file name and .json|
+    ||||
+    |---------|----------|Standalone cluster|VM|
+    |Input local file (Box 1): |	        This is your .json file from your first tool|same|
+    |HDFS server name ( Box 2):| 	This is your namenode, you can find this information using the `describe formatted` command above|`localhost`  (although write down namenode)|
+    |HDFS TCP port number (Box 3)| Accept the default|accept default|
+    |HDFS username (Box 4):|  		In the terminal type: `whoami` [exit hive first], or in the describe command under `owner` |same, will be `root` if using hortonworks|
+    |HDFS remote file (Box 4):| 	Use everything after and including the single slash from the location (above), and add a file name and .json|<-same|
+
+  **VM Steps**: You need to add your VM as localhost. Follow [these steps](http://helpdeskgeek.com/windows-7/windows-7-hosts-file/) and add the line `127.0.0.1 sandbox.hortonworks.com` to the file and save. ![](TutorialImages/hosts.PNG) If you aren't using Hortonworks - this is the namenode you found for box 1 above. 	
+ ![](TutorialImages/VMsteps.PNG)
 
    Run this tool.
 
