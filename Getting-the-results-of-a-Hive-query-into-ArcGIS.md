@@ -25,7 +25,7 @@
 	```sql
 	CREATE TABLE earthquakes_new(earthquake_date STRING, latitude DOUBLE, longitude DOUBLE, magnitude DOUBLE);
 	INSERT OVERWRITE TABLE earthquakes_new
-	SELECT event_date, latitude, longitude, magnitude
+	SELECT earthquake_date, latitude, longitude, magnitude
 	FROM earthquakes
 	WHERE latitude is not null;
 	```
