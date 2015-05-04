@@ -46,7 +46,7 @@
         OUTPUTFORMAT 'org.apache.hadoop.hive.ql.io.HiveIgnoreKeyTextOutputFormat';
         
 
-7. In hive type:  `describe formatted table_name;` , where `table_name` is the table you generated in Step 6 (i.e. `describe formatted input_ex`).
+7. In hive type:  `describe formatted table_name;` , where `table_name` is the table you generated in Step 6 (i.e. `describe formatted input_ex;`).
 
     ![](TutorialImages/Image4F2H.png)
 
