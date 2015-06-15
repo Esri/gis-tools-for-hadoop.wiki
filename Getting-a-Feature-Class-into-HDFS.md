@@ -29,7 +29,7 @@
 	|Formatted JSON (optional) (Box 4) :  | 	Do not select this option|
 
     Run this tool.
-
+ >  The JSON type must match the input type as decided in [Step 10 here](https://github.com/Esri/gis-tools-for-hadoop/wiki/Aggregating-CSV-Data-(Spatial-Binning))
 5. Open the .json file in a text editor (right click> edit!) you just generated (if you forget where, just double click the tool you ran).
 
     ![](TutorialImages/Image3F2H.png)
