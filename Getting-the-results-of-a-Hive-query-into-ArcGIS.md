@@ -37,8 +37,8 @@
 	```sql
 	DROP TABLE agg_samp;
 	CREATE TABLE agg_samp(area binary, count double)
-	ROW FORMAT SERDE 'com.esri.hadoop.hive.serde.JsonSerde'              
-	STORED AS INPUTFORMAT 'com.esri.json.hadoop.EnclosedJsonInputFormat'
+	ROW FORMAT SERDE 'com.esri.hadoop.hive.serde.EsriJsonSerDe' 
+	STORED AS INPUTFORMAT 'com.esri.json.hadoop.EnclosedEsriJsonInputFormat'
 	OUTPUTFORMAT 'org.apache.hadoop.hive.ql.io.HiveIgnoreKeyTextOutputFormat';
 	```
 	
