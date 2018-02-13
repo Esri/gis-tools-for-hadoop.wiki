@@ -75,10 +75,10 @@
 	        drop table taxi_agg;
 
 	        CREATE TABLE taxi_agg(area BINARY, count DOUBLE)
-	        ROW FORMAT SERDE 'com.esri.hadoop.hive.serde.JsonSerde'              
-	        STORED AS INPUTFORMAT 'com.esri.json.hadoop.UnenclosedJsonInputFormat'
+	        ROW FORMAT SERDE 'com.esri.hadoop.hive.serde.EsriJsonSerDe' 
+	        STORED AS INPUTFORMAT 'com.esri.json.hadoop.UnenclosedEsriJsonInputFormat'
 	        OUTPUTFORMAT 'org.apache.hadoop.hive.ql.io.HiveIgnoreKeyTextOutputFormat';
-  > 'com.esri.json.hadoop.UnenclosedJsonInputFormat' -> "Unenclosed" or "Enclosed" must match what is used in the [JSON to Features - Step 4](https://github.com/Esri/gis-tools-for-hadoop/wiki/Getting-a-Feature-Class-into-HDFS) tool.
+  > 'com.esri.json.hadoop.UnenclosedEsriJsonInputFormat' -> "Unenclosed" or "Enclosed" must match what is used in the [JSON to Features - Step 4](https://github.com/Esri/gis-tools-for-hadoop/wiki/Getting-a-Feature-Class-into-HDFS) tool.
 11. Rerun the query, and save the results to the new table `taxi_agg`:
 
 		FROM (SELECT ST_Bin(0.001, ST_Point(dropoff_longitude,dropoff_latitude)) bin_id, *FROM taxi_demo) bins
