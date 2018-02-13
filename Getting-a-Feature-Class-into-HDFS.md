@@ -41,8 +41,8 @@
         DROP TABLE input_ex;
 
         CREATE EXTERNAL TABLE input_ex(count int, geometry binary)                                         
-        ROW FORMAT SERDE 'com.esri.hadoop.hive.serde.JsonSerde'              
-        STORED AS INPUTFORMAT 'com.esri.json.hadoop.UnenclosedJsonInputFormat'
+        ROW FORMAT SERDE 'com.esri.hadoop.hive.serde.EsriJsonSerDe' 
+        STORED AS INPUTFORMAT 'com.esri.json.hadoop.UnenclosedEsriJsonInputFormat'
         OUTPUTFORMAT 'org.apache.hadoop.hive.ql.io.HiveIgnoreKeyTextOutputFormat';
         
 
