@@ -11,7 +11,7 @@
 
 **Toolkit Libraries**
 * [GIS Tools for Hadoop](https://github.com/Esri/gis-tools-for-hadoop)
-  * [Tutorials](https://github.com/Esri/gis-tools-for-hadoop/wiki)
+  * [Tutorials](https://github.com/Esri/gis-tools-for-hadoop/wiki#tutorials)
   * [Samples](https://github.com/Esri/gis-tools-for-hadoop/tree/master/samples)
 * [Esri Geometry API](https://github.com/Esri/geometry-api-java)
 * [Spatial Framework for Hadoop](https://github.com/Esri/spatial-framework-for-hadoop)
